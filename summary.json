@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "app": "news",
+ "name": "뉴스 각도기",
+ "url": "https://jjangguss-prog.github.io/news-gakdogi/",
+ "updated": "2026-12-19T12:11+09:00",
+ "asof": "12/19 12:11 갱신",
+ "line": "지금 꼭 알 것: 이더리움 8% 급등에 숏 3.5억달러 청산, 비트코인은 4만7000달러 탈환",
+ "facts": [
+  {
+   "k": "지금 확인",
+   "v": "25건"
+  },
+  {
+   "k": "오늘 안에",
+   "v": "19건"
+  },
+  {
+   "k": "다음 갱신",
+   "v": "12/20 12:00"
+  }
+ ],
+ "brief": [
+  "1. 이더리움 8% 급등에 숏 3.5억달러 청산, 비트코인은 4만7000달러 탈환",
+  "2. 연준 긴축 전망에 달러 반등, 금은 1% 넘게 내렸다",
+  "3. 코스피 18일 5,236 찍고 하락 전환, 외국인 11거래일 순매도",
+  "매크로: 연준 인사들의 인상 발언이 이어지고 있습니다. 달러지수 106.44(전일 +0.37%), 미 10년 국채 4.979%, 원/달러 1,344.0원(19일 10시 기준)입니다. 연준 1월 결정은 2027-01-27입니다.",
+  "주식: 18일 미국장은 나스닥 +1.92%, S&P500 +1.46%로 올랐습니다. 코스피는 18일 5,150.48로 마감(-0.06%)했고 외국인은 11거래일 순매도입니다. 마이크론이 6.2% 내려 월요일 한국 메모리주가 부담입니다."
+ ],
+ "links": [
+  {
+   "label": "매크로",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%A7%A4%ED%81%AC%EB%A1%9C"
+  },
+  {
+   "label": "부동산",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%B6%80%EB%8F%99%EC%82%B0"
+  },
+  {
+   "label": "주식",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%A3%BC%EC%8B%9D"
+  },
+  {
+   "label": "코인",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%BD%94%EC%9D%B8"
+  }
+ ]
+}
