@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "app": "news",
+ "name": "뉴스 각도기",
+ "url": "https://jjangguss-prog.github.io/news-gakdogi/",
+ "updated": "2026-12-12T11:51+09:00",
+ "asof": "12/12 11:51 갱신",
+ "line": "지금 꼭 알 것: 코스피 5.36% 급락 뒤, 日·대만·홍콩 야간선물 반등",
+ "facts": [
+  {
+   "k": "지금 확인",
+   "v": "29건"
+  },
+  {
+   "k": "오늘 안에",
+   "v": "32건"
+  },
+  {
+   "k": "다음 갱신",
+   "v": "12/13 12:00"
+  }
+ ],
+ "brief": [
+  "1. 코스피 5.36% 급락 뒤, 日·대만·홍콩 야간선물 반등",
+  "2. 연준 월러 \"내년 두세 차례 인상 신호로 읽었다\"",
+  "3. 비트코인 4.6만달러대, 이틀 새 7% 하락",
+  "매크로: 미국이 금리를 올렸고 월러 이사는 내년 두세 차례 인상 신호로 읽었습니다. 미 10년물 4.883%, 달러지수 105.49입니다.",
+  "주식: 코스피는 11일 5,064.32로 5.36% 급락 마감했고 코스닥은 3.53% 내렸습니다. 미국은 12일 S&P500 +0.28%, 나스닥 +1.09%로 반등했지만 한 달로는 둘 다 7% 안팎 내렸습니다."
+ ],
+ "links": [
+  {
+   "label": "매크로",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%A7%A4%ED%81%AC%EB%A1%9C"
+  },
+  {
+   "label": "부동산",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%B6%80%EB%8F%99%EC%82%B0"
+  },
+  {
+   "label": "주식",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%A3%BC%EC%8B%9D"
+  },
+  {
+   "label": "코인",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%BD%94%EC%9D%B8"
+  }
+ ]
+}
