@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "app": "news",
+ "name": "뉴스 각도기",
+ "url": "https://jjangguss-prog.github.io/news-gakdogi/",
+ "updated": "2026-12-05T11:52+09:00",
+ "asof": "12/05 11:52 갱신",
+ "line": "지금 꼭 알 것: 美 FOMC 한국시간 10일 새벽 결정, 트럼프 \"금리 올리면 안 돼\" 재압박",
+ "facts": [
+  {
+   "k": "지금 확인",
+   "v": "27건"
+  },
+  {
+   "k": "오늘 안에",
+   "v": "31건"
+  },
+  {
+   "k": "다음 갱신",
+   "v": "12/06 12:00"
+  }
+ ],
+ "brief": [
+  "1. 美 FOMC 한국시간 10일 새벽 결정, 트럼프 \"금리 올리면 안 돼\" 재압박",
+  "2. 코스피 장중 +3%에서 -4%로 급반전, 코스닥 매도 사이드카",
+  "3. NSA, 오픈AI·앤트로픽에 암호 연구 중단 요청 보도, 비트코인 28개월 최저",
+  "매크로: 연준이 한국시간 10일 새벽 금리를 정한다. 시장은 0.25%p 인상 가능성을 89.8%로 본다. 미국 11월 일자리가 6천명 줄자 원/달러는 1,318.1원까지 내려왔고 미 국채 10년은 5.022%다.",
+  "주식: 4일 코스피는 5,241.55(-5.01%), 코스닥은 711.39(-5.92%)로 마쳤다. 오픈AI 매출 정체에 나스닥도 -2.37%였고, 엔비디아 회계 불안까지 겹쳤다."
+ ],
+ "links": [
+  {
+   "label": "매크로",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%A7%A4%ED%81%AC%EB%A1%9C"
+  },
+  {
+   "label": "부동산",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%B6%80%EB%8F%99%EC%82%B0"
+  },
+  {
+   "label": "주식",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%A3%BC%EC%8B%9D"
+  },
+  {
+   "label": "코인",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%BD%94%EC%9D%B8"
+  }
+ ]
+}
