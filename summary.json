@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "app": "news",
+ "name": "뉴스 각도기",
+ "url": "https://jjangguss-prog.github.io/news-gakdogi/",
+ "updated": "2027-01-02T11:51+09:00",
+ "asof": "01/02 11:51 갱신",
+ "line": "지금 꼭 알 것: 미·이스라엘 이란 공습 재개, 미군 MOAB 첫 투하",
+ "facts": [
+  {
+   "k": "지금 확인",
+   "v": "22건"
+  },
+  {
+   "k": "오늘 안에",
+   "v": "22건"
+  },
+  {
+   "k": "다음 갱신",
+   "v": "01/03 12:00"
+  }
+ ],
+ "brief": [
+  "1. 미·이스라엘 이란 공습 재개, 미군 MOAB 첫 투하",
+  "2. 브렌트유 7% 급등 90달러, 4일 재개장 주목",
+  "3. 비트코인 이란 공습에 4% 급락, 4만7000달러 무너져",
+  "매크로: 미 10년 국채금리가 5.2%로 하루 새 0.14%p 올랐고 달러지수는 107.45입니다. 원/달러는 1,326.8원입니다. 연준 1월 인상 확률은 87.3%로 나옵니다.",
+  "주식: 코스피는 12월 30일 5,177.8로 1.16% 내렸고 코스닥은 2.27% 올랐습니다. 미국은 S&P500이 0.90%, 나스닥이 0.96% 내렸습니다. 삼성전자·하이닉스는 6월 고점보다 50~60%대 낮습니다."
+ ],
+ "links": [
+  {
+   "label": "매크로",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%A7%A4%ED%81%AC%EB%A1%9C"
+  },
+  {
+   "label": "부동산",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EB%B6%80%EB%8F%99%EC%82%B0"
+  },
+  {
+   "label": "주식",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%A3%BC%EC%8B%9D"
+  },
+  {
+   "label": "코인",
+   "url": "https://jjangguss-prog.github.io/news-gakdogi/#topic=%EC%BD%94%EC%9D%B8"
+  }
+ ]
+}
